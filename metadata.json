@@ -1,0 +1,5 @@
+{
+  "name": "Nix 1",
+  "description": "A sleek and modern web interface for the Nix 1 Large Language Model, powered by Google's Gemini API. Engage in dynamic, streaming conversations with an advanced AI.",
+  "requestFramePermissions": []
+}
